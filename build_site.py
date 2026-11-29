@@ -204,7 +204,10 @@ def main() -> int:
         print(f"missing ledger: {LEDGER}", file=sys.stderr)
         return 1
     rows, sweep = parse_ledger(LEDGER.read_text(encoding="utf-8"))
-    built = datetime.now().strftime("%Y-%m-%d %H:%M")
+    # Derive the build stamp from the ledger's sweep line so a rebuild with an
+    # unchanged ledger produces a byte-identical page (no CI commit churn).
+    m = re.match(r"(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}(?:\s+[A-Z]{2,5})?)", sweep or "")
+    built = m.group(1) if m else "unknown"
     payload = {"built": built, "sweep": sweep, "venues": rows}
     (OUT / "data.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
     (OUT / "events.ics").write_text(build_ics(rows), encoding="utf-8")
@@ -449,7 +452,7 @@ el("q").addEventListener("input", render);
      </a>`).join("");
 })();
 
-el("built").textContent = `Page generated ${DATA.built}. Countdowns recomputed in your browser each visit.`;
+el("built").textContent = `Ledger last swept ${DATA.built}. Countdowns recomputed in your browser on every visit.`;
 el("sweep").textContent = DATA.sweep ? `Last ledger sweep: ${DATA.sweep}` : "";
 render();
 </script>
