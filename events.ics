@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP deadlines
 BEGIN:VEVENT
 UID:ACM-C-C-Creativity-Cognition-2027-20270119@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:ACM C&C (Creativity & Cognition) 2027 — abstract [open]
 DESCRIPTION:abstract (day precision). Status: open. papers, pictorials, artworks; posters/demos/Rendezvous later
@@ -15,7 +15,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ACM-C-C-Creativity-Cognition-2027-20270125@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:ACM C&C (Creativity & Cognition) 2027 — full paper [open]
 DESCRIPTION:full paper (day precision). Status: open. papers, pictorials, artworks; posters/demos/Rendezvous later
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ACM-C-C-Creativity-Cognition-2027-20270318@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:ACM C&C (Creativity & Cognition) 2027 — posters/demos [open]
 DESCRIPTION:posters/demos (day precision). Status: open. papers, pictorials, artworks; posters/demos/Rendezvous later
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ACM-C-C-Creativity-Cognition-2027-20270423@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270423
 SUMMARY:ACM C&C (Creativity & Cognition) 2027 — Rendezvous + Creative Computing Contest [open]
 DESCRIPTION:Rendezvous + Creative Computing Contest (day precision). Status: open. papers, pictorials, artworks; posters/demos/Rendezvous later
@@ -42,7 +42,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20261109@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261109
 SUMMARY:AIMC 2027 — call opened [open]
 DESCRIPTION:call opened (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20270221@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:AIMC 2027 — paper abstract [open]
 DESCRIPTION:paper abstract (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20270228@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:AIMC 2027 — full [open]
 DESCRIPTION:full (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20270503@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270503
 SUMMARY:AIMC 2027 — notifications [open]
 DESCRIPTION:notifications (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20270607@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270607
 SUMMARY:AIMC 2027 — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:AIMC-2027-20270702@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270702
 SUMMARY:AIMC 2027 — early-bird [open]
 DESCRIPTION:early-bird (day precision). Status: open. 8th Conference on AI Music Creativity, theme "At the Limits of Immersion"; papers, music, workshops
@@ -96,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Ars-Electronica-Prix-2026-20260309@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20260309
 SUMMARY:Ars Electronica / Prix 2026 — deadline [closed]
 DESCRIPTION:deadline (day precision). Status: closed. Prix Ars Electronica + S+T+ARTS Prize
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20260910@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20260910
 SUMMARY:CHI 2027 — papers [open]
 DESCRIPTION:papers (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20261203@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:CHI 2027 — resubmission [open]
 DESCRIPTION:resubmission (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20261204@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:CHI 2027 — DEC prototype [open]
 DESCRIPTION:DEC prototype (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -132,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20261217@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:CHI 2027 — notifications [open]
 DESCRIPTION:notifications (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -141,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20270114@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:CHI 2027 — journals [open]
 DESCRIPTION:journals (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CHI-2027-20270121@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:CHI 2027 — posters/demos/SRC/SMP [open]
 DESCRIPTION:posters/demos/SRC/SMP (day precision). Status: open. papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)
@@ -159,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CTM-2027-20261001@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261001
 SUMMARY:CTM 2027 — selections announced [closed]
 DESCRIPTION:selections announced (month precision). Status: closed. festival; In Listening open call (closed)
@@ -168,7 +168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:CTM-2027-20261125@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261125
 SUMMARY:CTM 2027 — programme published [closed]
 DESCRIPTION:programme published (day precision). Status: closed. festival; In Listening open call (closed)
@@ -177,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20261201@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261201
 SUMMARY:EUSIPCO 2027 — special session proposals [open]
 DESCRIPTION:special session proposals (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -186,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20270206@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270206
 SUMMARY:EUSIPCO 2027 — conference papers [open]
 DESCRIPTION:conference papers (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -195,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20270301@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:EUSIPCO 2027 — tutorial proposals [open]
 DESCRIPTION:tutorial proposals (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -204,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20270430@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:EUSIPCO 2027 — journal papers [open]
 DESCRIPTION:journal papers (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -213,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20270602@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270602
 SUMMARY:EUSIPCO 2027 — author registration/early bird [open]
 DESCRIPTION:author registration/early bird (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -222,7 +222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EUSIPCO-2027-20270703@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270703
 SUMMARY:EUSIPCO 2027 — 3MT [open]
 DESCRIPTION:3MT (day precision). Status: open. conference papers, special sessions, tutorials, journal-track papers
@@ -231,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EvoMUSART-EvoStar-2027-20261116@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261116
 SUMMARY:EvoMUSART / EvoStar 2027 — deadline [closed]
 DESCRIPTION:deadline (day precision). Status: closed for papers; LBA open. papers (EvoMUSART = evolutionary music/art)
@@ -240,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EvoMUSART-EvoStar-2027-20270224@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:EvoMUSART / EvoStar 2027 — early registration [closed]
 DESCRIPTION:early registration (day precision). Status: closed for papers; LBA open. papers (EvoMUSART = evolutionary music/art)
@@ -249,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:EvoMUSART-EvoStar-2027-20270321@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:EvoMUSART / EvoStar 2027 — late-breaking abstracts [closed]
 DESCRIPTION:late-breaking abstracts (day precision). Status: closed for papers; LBA open. papers (EvoMUSART = evolutionary music/art)
@@ -258,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ICMC-2027-20270302@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270302
 SUMMARY:ICMC 2027 — papers [open]
 DESCRIPTION:papers (day precision). Status: open. full papers, music, installations, soundwalks, workshops/demos
@@ -267,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ICLC-2027-20260901@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20260901
 SUMMARY:ICLC 2027 — deadline [closed]
 DESCRIPTION:deadline (day precision). Status: closed for submissions; registration open. papers, performances, works (live coding)
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ICLC-2027-20261121@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261121
 SUMMARY:ICLC 2027 — acceptance [closed]
 DESCRIPTION:acceptance (day precision). Status: closed for submissions; registration open. papers, performances, works (live coding)
@@ -285,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ICLC-2027-20270214@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:ICLC 2027 — registration [closed]
 DESCRIPTION:registration (day precision). Status: closed for submissions; registration open. papers, performances, works (live coding)
@@ -294,7 +294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ISMIR-2027-20270309@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270309
 SUMMARY:ISMIR 2027 — abstract [open]
 DESCRIPTION:abstract (day precision). Status: open. papers
@@ -303,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ISMIR-2027-20270316@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270316
 SUMMARY:ISMIR 2027 — full paper [open]
 DESCRIPTION:full paper (day precision). Status: open. papers
@@ -312,7 +312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ISMIR-2027-20270602@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270602
 SUMMARY:ISMIR 2027 — notification [open]
 DESCRIPTION:notification (day precision). Status: open. papers
@@ -321,7 +321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ISMIR-2027-20270623@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270623
 SUMMARY:ISMIR 2027 — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open. papers
@@ -330,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MEC-Music-Encoding-2027-20261218@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:MEC (Music Encoding) 2027 — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. papers, posters, panels
@@ -339,7 +339,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20260917@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20260917
 SUMMARY:MMSys 2027 — research round 1 [open]
 DESCRIPTION:research round 1 (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -348,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20261119@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261119
 SUMMARY:MMSys 2027 — round 2 [open]
 DESCRIPTION:round 2 (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -357,7 +357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20261222@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:MMSys 2027 — notification [open]
 DESCRIPTION:notification (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -366,7 +366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20270111@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:MMSys 2027 — workshop papers / special session papers / OSS & datasets / demos & industry / doctoral symposium [open]
 DESCRIPTION:workshop papers / special session papers / OSS & datasets / demos & industry / doctoral symposium (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -375,7 +375,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20270201@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:MMSys 2027 — notification [open]
 DESCRIPTION:notification (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -384,7 +384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:MMSys-2027-20270219@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:MMSys 2027 — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open (11 Jan 2027 tracks); research track closed. ACM Multimedia Systems Conference: research track (2 rounds), workshop papers, special session papers, open-source software & datasets, demos & industry, doctoral symposium
@@ -393,7 +393,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270124@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270124
 SUMMARY:NIME 2027 — peer-reviewed: titles/abstracts [open]
 DESCRIPTION:peer-reviewed: titles/abstracts (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -402,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270131@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:NIME 2027 — full [open]
 DESCRIPTION:full (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -411,7 +411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270319@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:NIME 2027 — decisions [open]
 DESCRIPTION:decisions (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -420,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270404@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:NIME 2027 — juried tracks [open]
 DESCRIPTION:juried tracks (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -429,7 +429,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270430@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:NIME 2027 — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -438,7 +438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:NIME-2027-20270509@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270509
 SUMMARY:NIME 2027 — juried final materials [open]
 DESCRIPTION:juried final materials (day precision). Status: open. papers & research, music & performance, art & installations, alt.nime, artifacts, workshops, doctoral consortium
@@ -447,7 +447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Papers-20270119@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:SIGGRAPH 2027 Art Papers — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. long + short art papers (published in PACMCGIT); theme "Frugal Technologies and the Uncompromising Imagination"
@@ -456,7 +456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Papers-20270324@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270324
 SUMMARY:SIGGRAPH 2027 Art Papers — round-1 notification [open]
 DESCRIPTION:round-1 notification (day precision). Status: open. long + short art papers (published in PACMCGIT); theme "Frugal Technologies and the Uncompromising Imagination"
@@ -465,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Papers-20270421@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:SIGGRAPH 2027 Art Papers — revised papers [open]
 DESCRIPTION:revised papers (day precision). Status: open. long + short art papers (published in PACMCGIT); theme "Frugal Technologies and the Uncompromising Imagination"
@@ -474,7 +474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Papers-20270528@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270528
 SUMMARY:SIGGRAPH 2027 Art Papers — final to TAPS [open]
 DESCRIPTION:final to TAPS (day precision). Status: open. long + short art papers (published in PACMCGIT); theme "Frugal Technologies and the Uncompromising Imagination"
@@ -483,7 +483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Gallery-CraftWare-other-programs-20270202@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:SIGGRAPH 2027 Art Gallery ("CraftWare") + other programs — Art Gallery [open]
 DESCRIPTION:Art Gallery (day precision). Status: open. juried art exhibition (craft × technology); talks, panels, courses, Real-Time Live!, Immersive Pavilion, Spatial Storytelling, Production Sessions, Educator's Forum
@@ -492,7 +492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:SIGGRAPH-2027-Art-Gallery-CraftWare-other-programs-20270223@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:SIGGRAPH 2027 Art Gallery ("CraftWare") + other programs — talks/panels/courses/Real-Time Live!/Immersive Pavilion/Spatial Storytelling/Production Sessions/Educator's Forum [open]
 DESCRIPTION:talks/panels/courses/Real-Time Live!/Immersive Pavilion/Spatial Storytelling/Production Sessions/Educator's Forum (day precision). Status: open. juried art exhibition (craft × technology); talks, panels, courses, Real-Time Live!, Immersive Pavilion, Spatial Storytelling, Production Sessions, Educator's Forum
@@ -501,7 +501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:TISMIR-20261201@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261201
 SUMMARY:TISMIR — "Open Music Data for Music Processing Research" [open]
 DESCRIPTION:"Open Music Data for Music Processing Research" (day precision). Status: open. papers + special collections
@@ -510,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:TISMIR-20260901@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20260901
 SUMMARY:TISMIR — "Language-Centric MIR" closed [open]
 DESCRIPTION:"Language-Centric MIR" closed (day precision). Status: open. papers + special collections
@@ -519,7 +519,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Transmediale-2027-groundstates--20261215@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Transmediale 2027 ("groundstates") — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. volunteers, professional accreditation
@@ -528,7 +528,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:Transmediale-2027-Residencies-20261119@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261119
 SUMMARY:Transmediale 2027 Residencies — 2027 residents announced [closed]
 DESCRIPTION:2027 residents announced (day precision). Status: closed. residencies
@@ -537,7 +537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:UBIMUS-2027-Ubiquitous-Music-Workshop--20261015@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261015
 SUMMARY:UBIMUS 2027 (Ubiquitous Music Workshop) — submissions opened [open]
 DESCRIPTION:submissions opened (day precision). Status: open. papers, workshops, demos, panels, music/installations/performances (≤10 min)
@@ -546,7 +546,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:UBIMUS-2027-Ubiquitous-Music-Workshop--20270208@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:UBIMUS 2027 (Ubiquitous Music Workshop) — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. papers, workshops, demos, panels, music/installations/performances (≤10 min)
@@ -555,7 +555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WASPAA-2027-20270414@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270414
 SUMMARY:WASPAA 2027 — abstract [open]
 DESCRIPTION:abstract (day precision). Status: open. IEEE workshop papers (audio/acoustics signal processing)
@@ -564,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WASPAA-2027-20270421@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:WASPAA 2027 — final paper [open]
 DESCRIPTION:final paper (day precision). Status: open. IEEE workshop papers (audio/acoustics signal processing)
@@ -573,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WASPAA-2027-20270702@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270702
 SUMMARY:WASPAA 2027 — notification [open]
 DESCRIPTION:notification (day precision). Status: open. IEEE workshop papers (audio/acoustics signal processing)
@@ -582,7 +582,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WASPAA-2027-20270716@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270716
 SUMMARY:WASPAA 2027 — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open. IEEE workshop papers (audio/acoustics signal processing)
@@ -591,7 +591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xCoAx-2027-20270131@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:xCoAx 2027 — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. papers, artworks, performances; School of X
@@ -600,7 +600,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xCoAx-2027-20270329@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270329
 SUMMARY:xCoAx 2027 — notifications [open]
 DESCRIPTION:notifications (day precision). Status: open. papers, artworks, performances; School of X
@@ -609,7 +609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xCoAx-2027-20270426@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270426
 SUMMARY:xCoAx 2027 — registration [open]
 DESCRIPTION:registration (day precision). Status: open. papers, artworks, performances; School of X
@@ -618,7 +618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:xCoAx-2027-20270502@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270502
 SUMMARY:xCoAx 2027 — final versions 30 Apr/ [open]
 DESCRIPTION:final versions 30 Apr/ (day precision). Status: open. papers, artworks, performances; School of X
@@ -627,7 +627,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WAC-2027-Web-Audio-Conference--20261220@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:WAC 2027 (Web Audio Conference) — deadline [open]
 DESCRIPTION:deadline (day precision). Status: open. papers (long/short), practitioner talks, performances, artworks/demos, workshops
@@ -636,7 +636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WAC-2027-Web-Audio-Conference--20270208@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:WAC 2027 (Web Audio Conference) — notification [open]
 DESCRIPTION:notification (day precision). Status: open. papers (long/short), practitioner talks, performances, artworks/demos, workshops
@@ -645,7 +645,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WAC-2027-Web-Audio-Conference--20270301@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:WAC 2027 (Web Audio Conference) — early bird [open]
 DESCRIPTION:early bird (day precision). Status: open. papers (long/short), practitioner talks, performances, artworks/demos, workshops
@@ -654,7 +654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:WAC-2027-Web-Audio-Conference--20270330@cfp-tracker
-DTSTAMP:20261129T004156Z
+DTSTAMP:20261129T004224Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:WAC 2027 (Web Audio Conference) — camera-ready [open]
 DESCRIPTION:camera-ready (day precision). Status: open. papers (long/short), practitioner talks, performances, artworks/demos, workshops
