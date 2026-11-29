@@ -13,6 +13,7 @@ import json
 import re
 import sys
 from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -173,8 +174,25 @@ def ics_date(iso: str) -> str:
     return f"{y}{m}01"
 
 
-def build_ics(rows: list[dict]) -> str:
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+def sweep_stamp(sweep: str) -> tuple[str, str]:
+    """(ics DTSTAMP, human label) derived from the ledger's 'Last sweep' line.
+
+    Both build outputs (page and calendar) key off the ledger, never the wall
+    clock, so rebuilding an unchanged ledger is a no-op for version control.
+    """
+    m = re.match(r"(\d{4}-\d{2}-\d{2})\s+(\d{2}):(\d{2})(?:\s+([A-Za-z]{2,5}))?", sweep or "")
+    if not m:
+        return "19700101T000000Z", "unknown"
+    day, hh, mm, tzname = m.group(1), m.group(2), m.group(3), (m.group(4) or "ET")
+    y, mo, d = (int(x) for x in day.split("-"))
+    try:
+        local = datetime(y, mo, d, int(hh), int(mm), tzinfo=ZoneInfo("America/New_York"))
+    except Exception:  # noqa: BLE001 - bad clock in the ledger is not fatal
+        return "19700101T000000Z", f"{day} {hh}:{mm} {tzname}"
+    return local.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ"), f"{day} {hh}:{mm} {tzname}"
+
+
+def build_ics(rows: list[dict], stamp: str) -> str:
     lines = [
         "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//CFP Tracker//EN",
         "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:CFP deadlines",
@@ -206,11 +224,10 @@ def main() -> int:
     rows, sweep = parse_ledger(LEDGER.read_text(encoding="utf-8"))
     # Derive the build stamp from the ledger's sweep line so a rebuild with an
     # unchanged ledger produces a byte-identical page (no CI commit churn).
-    m = re.match(r"(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}(?:\s+[A-Z]{2,5})?)", sweep or "")
-    built = m.group(1) if m else "unknown"
+    ics_stamp, built = sweep_stamp(sweep)
     payload = {"built": built, "sweep": sweep, "venues": rows}
     (OUT / "data.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
-    (OUT / "events.ics").write_text(build_ics(rows), encoding="utf-8")
+    (OUT / "events.ics").write_text(build_ics(rows, ics_stamp), encoding="utf-8")
     (OUT / "index.html").write_text(render_page(payload), encoding="utf-8")
 
     full = sum(1 for r in rows for d in r["deadlines"] if d["precision"] == "day")
