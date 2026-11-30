@@ -217,6 +217,31 @@ def build_ics(rows: list[dict], stamp: str) -> str:
     return "\r\n".join(lines) + "\r\n"
 
 
+def sweep_summary(sweep: str) -> tuple[str, str]:
+    """(stats, headline) from the ledger's 'Last sweep' line.
+
+    That line accumulates a rolling history ("... Previous: ... Previously: ...").
+    The page only needs the counters plus the newest change, so the rest is
+    dropped rather than dumped into the footer.
+    """
+    if not sweep:
+        return "", ""
+    m = re.search(r"\(([^)]*)\)", sweep)
+    stats = ""
+    if m:
+        stats = m.group(1).split(";")[0].strip()
+        stats = re.sub(r"\s*,\s*", ", ", stats)
+    headline = ""
+    if m:
+        tail = sweep[m.end():].strip()
+        tail = tail.split("Previous:")[0].strip(" ;—–-")
+        headline = re.sub(r"\s+", " ", tail).lstrip(" .;:—–-")
+    if len(headline) > 210:
+        cut = headline[:210].rsplit(" ", 1)[0]
+        headline = cut.rstrip(",;:.") + "…"
+    return stats, headline
+
+
 def main() -> int:
     if not LEDGER.exists():
         print(f"missing ledger: {LEDGER}", file=sys.stderr)
@@ -225,7 +250,9 @@ def main() -> int:
     # Derive the build stamp from the ledger's sweep line so a rebuild with an
     # unchanged ledger produces a byte-identical page (no CI commit churn).
     ics_stamp, built = sweep_stamp(sweep)
-    payload = {"built": built, "sweep": sweep, "venues": rows}
+    sweep_stats, sweep_latest = sweep_summary(sweep)
+    payload = {"built": built, "sweep": sweep, "sweep_stats": sweep_stats,
+               "sweep_latest": sweep_latest, "venues": rows}
     (OUT / "data.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
     (OUT / "events.ics").write_text(build_ics(rows, ics_stamp), encoding="utf-8")
     (OUT / "index.html").write_text(render_page(payload), encoding="utf-8")
@@ -354,7 +381,7 @@ footer{margin-top:34px; color:var(--dim-2); font-size:12.5px; border-top:1px sol
 
 <footer>
   <div id="built"></div>
-  <div id="sweep"></div>
+  <div id="sweep" style="max-width:90ch"></div>
   <div>Generated from a maintained ledger · <a href="data.json">data.json</a> · <a href="events.ics">calendar (.ics)</a></div>
 </footer>
 </div>
@@ -469,8 +496,8 @@ el("q").addEventListener("input", render);
      </a>`).join("");
 })();
 
-el("built").textContent = `Ledger last swept ${DATA.built}. Countdowns recomputed in your browser on every visit.`;
-el("sweep").textContent = DATA.sweep ? `Last ledger sweep: ${DATA.sweep}` : "";
+el("built").textContent = `Ledger last swept ${DATA.built}${DATA.sweep_stats ? ` · ${DATA.sweep_stats}` : ""}. Countdowns recomputed in your browser on every visit.`;
+el("sweep").textContent = DATA.sweep_latest ? `Latest change: ${DATA.sweep_latest}` : "";
 render();
 </script>
 </body>

@@ -1,6 +1,8 @@
 {
- "built": "2026-11-29 09:01 EST",
- "sweep": "2026-11-29 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Both changes cosmetic: Transmediale homepage now exposes programme day pages for 29/30/31 Jan 2027 (festival dates unchanged at 28–31 Jan; volunteer + professional accreditation deadline still 15 Dec 2026, page says accreditation \"extended until 15 December\"); NeurIPS homepage diff is whitespace-only — same 2026-cycle notices (paper locations, Sept 30 presentation preferences, 25 Aug housing warning), still no 2027 call. No new calls, nothing closed. Previous: 2026-11-28 — Transmediale 2027: Saturday festival programme (30 Jan 2027) first announced, expanding through silent green & Arsenal Kino — programme only, no submission deadline moved; volunteer + professional accreditation still 15 Dec 2026. Before that: 2026-11-27 — festival dates published — opening evening 28 Jan 2027, 18:00 at silent green Kulturquartier; Friday main-stage programme 29 Jan 2027 (Betonhalle, Arsenal Kino); festival \"groundstates\" runs the last week of January 2027; exhibition \"fragile currents\" at Akademie der Künste 27 Jan–7 Mar 2027. Volunteer + professional accreditation deadlines unchanged at 15 Dec 2026. Previously: 2026-11-26 — MMSys 2027 research round 2 closed 19 Nov 2026 (notification 22 Dec); workshop papers, special session papers, OSS & datasets, demos & industry and doctoral symposium due 11 Jan 2027 (verified on 2027.acmmmsys.org/deadlines.html); SIGGRAPH 2026 page cosmetic only. Previously: 2026-11-25 — CTM 2027 programme published (club nights 22 Jan Berghain/Panorama Bar, 29 Jan Berghain Säule; artistic lab 22–24 Jan Silent Green; presentations 24 Jan Silent Green), no new call. Previously: 2026-11-24 — CHI 2027 deadline blocks re-laid out — resubmission 3 Dec 2026 and Digital Experience Competition 4 Dec 2026 (both AoE) confirmed, no dates moved; Transmediale 2027 residents announced (residency call closed). Previously: SIGGRAPH 2027 CFP found 22 Nov; MTG/UPF additions 23 Nov = WAC 2027, MEC 2027 call page, AIMC 2027, UBIMUS 2027, EUSIPCO 2027, WASPAA 2027, MMSys 2027. The MTG dataset is pulled and diffed every run by scripts/mtg_pull.py; gaps against this ledger are reported automatically.",
+ "built": "2026-11-30 09:01 EST",
+ "sweep": "2026-11-30 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Both changes cosmetic: ISMIR 2027 nav labels reordered (same five links), NeurIPS homepage nav links reordered and re-capitalised (same set incl. \"Call For Creative AI\") — no dates, no new 2027 call. No new calls, nothing closed. Prior: 2026-11-29 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull no changes, no gaps). Both changes cosmetic: Transmediale homepage now exposes programme day pages for 29/30/31 Jan 2027 (festival dates unchanged at 28–31 Jan; volunteer + professional accreditation deadline still 15 Dec 2026, page says accreditation \"extended until 15 December\"); NeurIPS homepage diff is whitespace-only — same 2026-cycle notices (paper locations, Sept 30 presentation preferences, 25 Aug housing warning), still no 2027 call. No new calls, nothing closed. Previous: 2026-11-28 — Transmediale 2027: Saturday festival programme (30 Jan 2027) first announced, expanding through silent green & Arsenal Kino — programme only, no submission deadline moved; volunteer + professional accreditation still 15 Dec 2026. Before that: 2026-11-27 — festival dates published — opening evening 28 Jan 2027, 18:00 at silent green Kulturquartier; Friday main-stage programme 29 Jan 2027 (Betonhalle, Arsenal Kino); festival \"groundstates\" runs the last week of January 2027; exhibition \"fragile currents\" at Akademie der Künste 27 Jan–7 Mar 2027. Volunteer + professional accreditation deadlines unchanged at 15 Dec 2026. Previously: 2026-11-26 — MMSys 2027 research round 2 closed 19 Nov 2026 (notification 22 Dec); workshop papers, special session papers, OSS & datasets, demos & industry and doctoral symposium due 11 Jan 2027 (verified on 2027.acmmmsys.org/deadlines.html); SIGGRAPH 2026 page cosmetic only. Previously: 2026-11-25 — CTM 2027 programme published (club nights 22 Jan Berghain/Panorama Bar, 29 Jan Berghain Säule; artistic lab 22–24 Jan Silent Green; presentations 24 Jan Silent Green), no new call. Previously: 2026-11-24 — CHI 2027 deadline blocks re-laid out — resubmission 3 Dec 2026 and Digital Experience Competition 4 Dec 2026 (both AoE) confirmed, no dates moved; Transmediale 2027 residents announced (residency call closed). Previously: SIGGRAPH 2027 CFP found 22 Nov; MTG/UPF additions 23 Nov = WAC 2027, MEC 2027 call page, AIMC 2027, UBIMUS 2027, EUSIPCO 2027, WASPAA 2027, MMSys 2027. The MTG dataset is pulled and diffed every run by scripts/mtg_pull.py; gaps against this ledger are reported automatically.",
+ "sweep_stats": "41 sources, 2 changed, 0 errors",
+ "sweep_latest": "Both changes cosmetic: ISMIR 2027 nav labels reordered (same five links), NeurIPS homepage nav links reordered and re-capitalised (same set incl. \"Call For Creative AI\") — no dates, no new 2027 call. No new…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -1005,7 +1007,47 @@
    ]
   },
   {
-   "venue": "DIS / TEI (ACM art tracks)",
+   "venue": "DIS 2027 (ACM Designing Interactive Systems) — Interactivity & Arts",
+   "event_dates": "28 June–2 July 2027, Stockholm, Sweden; theme \"Sensuous Knowing – Sensuous Designing\"",
+   "what": "Interactivity & Arts track: prototypes, installations, techno-craft, speculative artefacts, artworks, interactive experiences (submissions exploratory/ambitious/reflective; soma, material-digital entanglement). Also on the same site: full papers + pictorials (title/abstract 11 Jan 2027, full 18 Jan 2027), workshops 1 Feb 2027, doctoral consortium 19 Feb 2027",
+   "status": "open",
+   "status_note": "open",
+   "url": "https://dis.acm.org/2027/interactivity-arts/",
+   "deadlines": [
+    {
+     "label": "Interactivity & Arts",
+     "date": "2027-02-19",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "acceptance notification",
+     "date": "2027-03-19",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "camera-ready",
+     "date": "2027-04-16",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "registration opens",
+     "date": "2027-03-05",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "early bird ends",
+     "date": "2027-05-21",
+     "precision": "day",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "venue": "TEI (ACM Tangible, Embedded and Embodied Interaction) art tracks",
    "event_dates": "annual",
    "what": "art papers, pictorials, artworks",
    "status": "unknown",
@@ -1013,13 +1055,13 @@
    "url": "https://sigchi.org/conferences/",
    "deadlines": [
     {
-     "label": "via SIGCHI listing only",
+     "label": "NOT MONITORED: SIGCHI listing only",
      "date": null,
      "precision": "none",
      "note": ""
     },
     {
-     "label": "per-edition sites (dis2026/tei2026.acm.org) do not resolve",
+     "label": "per-edition sites (tei2026.acm.org) do not resolve",
      "date": null,
      "precision": "none",
      "note": ""
