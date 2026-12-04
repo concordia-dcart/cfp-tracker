@@ -1,8 +1,8 @@
 {
- "built": "2026-12-03 09:01 EST",
- "sweep": "2026-12-03 09:01 EST (43 sources, 1 changed, 0 errors; MTG pull 704 editions + 134 journal entries, 3 new editions, no gaps remaining). Only the MTG conference list changed: it gained FA 2027 (Acoustics ’27, Brussels, 21–25 June 2027, abstracts 25 Jan 2027), ICNMC 2027 (Treviso, 20–21 March 2027, deadline 17 Jan 2027) and ISMIR 2027, which was already tracked. Both gaps were verified on the venues’ own pages and added to the ledger and sources.txt; no deadline moves, nothing closed. Prior: 2026-12-02 09:01 EST (43 sources, 0 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). No new calls, no deadline moves, nothing closed; TISMIR’s “Open Music Data” collection deadline passed 1 Dec. Prior: 2026-12-01 09:01 EST (43 sources, 1 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Only change was the Ars Electronica news page, and it is a programme item, not a call: \"RoboArena\" opens at the Ars Electronica Center 30 Nov 2026, 18:30; the Prix page still carries only the 2026 timeline, so the Prix 2027 open call has not been announced yet. No new calls, nothing closed. Prior: 2026-11-30 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Both changes cosmetic: ISMIR 2027 nav labels reordered (same five links), NeurIPS homepage nav links reordered and re-capitalised (same set incl. \"Call For Creative AI\") — no dates, no new 2027 call. No new calls, nothing closed. Prior: 2026-11-29 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull no changes, no gaps). Both changes cosmetic: Transmediale homepage now exposes programme day pages for 29/30/31 Jan 2027 (festival dates unchanged at 28–31 Jan; volunteer + professional accreditation deadline still 15 Dec 2026, page says accreditation \"extended until 15 December\"); NeurIPS homepage diff is whitespace-only — same 2026-cycle notices (paper locations, Sept 30 presentation preferences, 25 Aug housing warning), still no 2027 call. No new calls, nothing closed. Previous: 2026-11-28 — Transmediale 2027: Saturday festival programme (30 Jan 2027) first announced, expanding through silent green & Arsenal Kino — programme only, no submission deadline moved; volunteer + professional accreditation still 15 Dec 2026. Before that: 2026-11-27 — festival dates published — opening evening 28 Jan 2027, 18:00 at silent green Kulturquartier; Friday main-stage programme 29 Jan 2027 (Betonhalle, Arsenal Kino); festival \"groundstates\" runs the last week of January 2027; exhibition \"fragile currents\" at Akademie der Künste 27 Jan–7 Mar 2027. Volunteer + professional accreditation deadlines unchanged at 15 Dec 2026. Previously: 2026-11-26 — MMSys 2027 research round 2 closed 19 Nov 2026 (notification 22 Dec); workshop papers, special session papers, OSS & datasets, demos & industry and doctoral symposium due 11 Jan 2027 (verified on 2027.acmmmsys.org/deadlines.html); SIGGRAPH 2026 page cosmetic only. Previously: 2026-11-25 — CTM 2027 programme published (club nights 22 Jan Berghain/Panorama Bar, 29 Jan Berghain Säule; artistic lab 22–24 Jan Silent Green; presentations 24 Jan Silent Green), no new call. Previously: 2026-11-24 — CHI 2027 deadline blocks re-laid out — resubmission 3 Dec 2026 and Digital Experience Competition 4 Dec 2026 (both AoE) confirmed, no dates moved; Transmediale 2027 residents announced (residency call closed). Previously: SIGGRAPH 2027 CFP found 22 Nov; MTG/UPF additions 23 Nov = WAC 2027, MEC 2027 call page, AIMC 2027, UBIMUS 2027, EUSIPCO 2027, WASPAA 2027, MMSys 2027. The MTG dataset is pulled and diffed every run by scripts/mtg_pull.py; gaps against this ledger are reported automatically.",
- "sweep_stats": "43 sources, 1 changed, 0 errors",
- "sweep_latest": "Only the MTG conference list changed: it gained FA 2027 (Acoustics ’27, Brussels, 21–25 June 2027, abstracts 25 Jan 2027), ICNMC 2027 (Treviso, 20–21 March 2027, deadline 17 Jan 2027) and ISMIR 2027, which was…",
+ "built": "2026-12-04 09:02 EST",
+ "sweep": "2026-12-04 09:02 EST (46 sources, 5 changed, 0 errors; MTG pull 704 editions + 134 journal entries, no changes, no gaps — all 10 future-deadline MTG editions already in ledger). No new calls and no extensions; four changes cosmetic, one a closure: ISMIR 2027 dropped “About” from its nav, NeurIPS homepage swapped old news items for a 4 Dec post on its 2026 Position Paper Track (news, not a call), Transmediale removed the paragraph about its 2 Dec festival prelude (event now past), Organised Sound reformatted its submission instructions with no date change, and CHI 2027 flipped its resubmission (3 Dec) and Digital Experience Competition (4 Dec) blocks to “deadline has passed”, leaving journals 14 Jan 2027 as its next deadline. Verified live on chi2027.acm.org and on the MEC 2027 call (“deadline will not be extended”, 18 Dec 2026). Prior: 2026-12-03 09:01 EST (43 sources, 1 changed, 0 errors; MTG pull 704 editions + 134 journal entries, 3 new editions, no gaps remaining). Only the MTG conference list changed: it gained FA 2027 (Acoustics ’27, Brussels, 21–25 June 2027, abstracts 25 Jan 2027), ICNMC 2027 (Treviso, 20–21 March 2027, deadline 17 Jan 2027) and ISMIR 2027, which was already tracked. Both gaps were verified on the venues’ own pages and added to the ledger and sources.txt; no deadline moves, nothing closed. Prior: 2026-12-02 09:01 EST (43 sources, 0 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). No new calls, no deadline moves, nothing closed; TISMIR’s “Open Music Data” collection deadline passed 1 Dec. Prior: 2026-12-01 09:01 EST (43 sources, 1 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Only change was the Ars Electronica news page, and it is a programme item, not a call: \"RoboArena\" opens at the Ars Electronica Center 30 Nov 2026, 18:30; the Prix page still carries only the 2026 timeline, so the Prix 2027 open call has not been announced yet. No new calls, nothing closed. Prior: 2026-11-30 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull 701 editions + 134 journal entries, no changes, no gaps — all 7 future-deadline MTG editions already in ledger). Both changes cosmetic: ISMIR 2027 nav labels reordered (same five links), NeurIPS homepage nav links reordered and re-capitalised (same set incl. \"Call For Creative AI\") — no dates, no new 2027 call. No new calls, nothing closed. Prior: 2026-11-29 09:01 EST (41 sources, 2 changed, 0 errors; MTG pull no changes, no gaps). Both changes cosmetic: Transmediale homepage now exposes programme day pages for 29/30/31 Jan 2027 (festival dates unchanged at 28–31 Jan; volunteer + professional accreditation deadline still 15 Dec 2026, page says accreditation \"extended until 15 December\"); NeurIPS homepage diff is whitespace-only — same 2026-cycle notices (paper locations, Sept 30 presentation preferences, 25 Aug housing warning), still no 2027 call. No new calls, nothing closed. Previous: 2026-11-28 — Transmediale 2027: Saturday festival programme (30 Jan 2027) first announced, expanding through silent green & Arsenal Kino — programme only, no submission deadline moved; volunteer + professional accreditation still 15 Dec 2026. Before that: 2026-11-27 — festival dates published — opening evening 28 Jan 2027, 18:00 at silent green Kulturquartier; Friday main-stage programme 29 Jan 2027 (Betonhalle, Arsenal Kino); festival \"groundstates\" runs the last week of January 2027; exhibition \"fragile currents\" at Akademie der Künste 27 Jan–7 Mar 2027. Volunteer + professional accreditation deadlines unchanged at 15 Dec 2026. Previously: 2026-11-26 — MMSys 2027 research round 2 closed 19 Nov 2026 (notification 22 Dec); workshop papers, special session papers, OSS & datasets, demos & industry and doctoral symposium due 11 Jan 2027 (verified on 2027.acmmmsys.org/deadlines.html); SIGGRAPH 2026 page cosmetic only. Previously: 2026-11-25 — CTM 2027 programme published (club nights 22 Jan Berghain/Panorama Bar, 29 Jan Berghain Säule; artistic lab 22–24 Jan Silent Green; presentations 24 Jan Silent Green), no new call. Previously: 2026-11-24 — CHI 2027 deadline blocks re-laid out — resubmission 3 Dec 2026 and Digital Experience Competition 4 Dec 2026 (both AoE) confirmed, no dates moved; Transmediale 2027 residents announced (residency call closed). Previously: SIGGRAPH 2027 CFP found 22 Nov; MTG/UPF additions 23 Nov = WAC 2027, MEC 2027 call page, AIMC 2027, UBIMUS 2027, EUSIPCO 2027, WASPAA 2027, MMSys 2027. The MTG dataset is pulled and diffed every run by scripts/mtg_pull.py; gaps against this ledger are reported automatically.",
+ "sweep_stats": "46 sources, 5 changed, 0 errors",
+ "sweep_latest": "No new calls and no extensions; four changes cosmetic, one a closure: ISMIR 2027 dropped “About” from its nav, NeurIPS homepage swapped old news items for a 4 Dec post on its 2026 Position Paper Track (news…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -127,7 +127,7 @@
    "event_dates": "10–14 May 2027, Pittsburgh",
    "what": "papers, posters, demos, panels, workshops, journals; Digital Experience Competition (conference-experience prototypes)",
    "status": "open",
-   "status_note": "open",
+   "status_note": "open (journals + posters/demos)",
    "url": "https://chi2027.acm.org/",
    "deadlines": [
     {
@@ -143,13 +143,19 @@
      "note": ""
     },
     {
-     "label": "DEC prototype",
+     "label": "and DEC prototype",
      "date": "2026-12-04",
      "precision": "day",
      "note": ""
     },
     {
-     "label": "notifications",
+     "label": "all passed",
+     "date": "2026-12-04",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "paper notification",
      "date": "2026-12-17",
      "precision": "day",
      "note": ""
@@ -157,6 +163,12 @@
     {
      "label": "journals",
      "date": "2027-01-14",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "deadline",
+     "date": "2027-01-28",
      "precision": "day",
      "note": ""
     },
@@ -420,8 +432,8 @@
   },
   {
    "venue": "ICLC 2027",
-   "event_dates": "9–13 Mar 2027",
-   "what": "papers, performances, works (live coding)",
+   "event_dates": "9–13 Mar 2027, Antwerp (deSingel + Royal Conservatoire, Desguinlei 25)",
+   "what": "papers, performances, works, workshops, installations (live coding); satellite events",
    "status": "closed",
    "status_note": "closed for submissions; registration open",
    "url": "https://iclc.toplap.org/2027/",
@@ -439,8 +451,20 @@
      "note": ""
     },
     {
+     "label": "presenter info (rider/promo",
+     "date": "2026-12-10",
+     "precision": "day",
+     "note": ""
+    },
+    {
      "label": "registration",
      "date": "2027-02-14",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "satellite-event declarations",
+     "date": "2027-02-01",
      "precision": "day",
      "note": ""
     }
