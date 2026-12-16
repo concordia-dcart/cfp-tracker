@@ -1,8 +1,8 @@
 {
- "built": "2026-12-15 08:17 EST",
- "sweep": "2026-12-15 08:17 EST (48 sources, 3 changed, 2 errors; MTG pull 706 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). No new calls and no deadline moves; all three page changes are non-submission: ismir2027.ismir.net dropped nav link text (tentative dates stand: abstract 9 Mar, full 16 Mar 2027), cc.acm.org added a “Papers · Pictorials · Artworks” anchor link on its 2027 page (dates unchanged: abstract 19 Jan, full 25 Jan 2027), and transactions.ismir.net rolled its latest-article listing (Pachet, 14 Dec 2026). Failures unchanged: MUTEK (page returns, no submission text) and the DAFx society page dafx.de (no submission text; the DAFx27 call page fetched normally). Nearest closings: Transmediale 2027 volunteer/accreditation 15 Dec (today), MEC 2027 18 Dec (3d), WAC 2027 20 Dec (5d). Prior: 2026-12-14 08:17 EST (48 sources, 0 changed, 2 errors; no new calls, no moves; same two failures).",
+ "built": "2026-12-16 08:18 EST",
+ "sweep": "2026-12-16 08:18 EST (48 sources, 3 changed, 2 errors; MTG pull 706 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). WASPAA 2027 dates moved: notification 2 Jul → 30 Jun 2027, camera-ready 16 Jul → 14 Jul 2027, and an author-registration deadline of 26 Jul 2027 added (all 23:59 AoE; more timeline details early 2027; abstract 14 Apr / final paper 21 Apr unchanged). Transmediale 2027 volunteer/accreditation deadline (15 Dec) passed → closed. Other changes non-submission: EvoMUSART/EvoStar page re-formatted (struck-through passed dates, no new dates), NeurIPS added a 15 Dec 2026 news date (no 2027 call). Failures unchanged (MUTEK, DAFx society page). Nearest closings: MEC 2027 18 Dec (2d), WAC 2027 20 Dec (4d).",
  "sweep_stats": "48 sources, 3 changed, 2 errors",
- "sweep_latest": "No new calls and no deadline moves; all three page changes are non-submission: ismir2027.ismir.net dropped nav link text (tentative dates stand: abstract 9 Mar, full 16 Mar 2027), cc.acm.org added a “Papers ·…",
+ "sweep_latest": "WASPAA 2027 dates moved: notification 2 Jul → 30 Jun 2027, camera-ready 16 Jul → 14 Jul 2027, and an author-registration deadline of 26 Jul 2027 added (all 23:59 AoE; more timeline details early 2027; abstract…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -952,8 +952,8 @@
    "venue": "Transmediale 2027 (\"groundstates\")",
    "event_dates": "festival 28–31 Jan 2027, silent green Kulturquartier Berlin (opening evening 28 Jan 18:00; Friday main-stage programme 29 Jan at Betonhalle + Arsenal Kino); exhibition \"fragile currents\" 27 Jan–7 Mar 2027, Akademie der Künste Hanseatenweg",
    "what": "volunteers, professional accreditation",
-   "status": "open",
-   "status_note": "open",
+   "status": "closed",
+   "status_note": "closed",
    "url": "https://transmediale.de/en/2027/festival-2027",
    "deadlines": [
     {
@@ -1030,13 +1030,19 @@
     },
     {
      "label": "notification",
-     "date": "2027-07-02",
+     "date": "2027-06-30",
      "precision": "day",
      "note": ""
     },
     {
      "label": "camera-ready",
-     "date": "2027-07-16",
+     "date": "2027-07-14",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "author registration",
+     "date": "2027-07-26",
      "precision": "day",
      "note": ""
     }
