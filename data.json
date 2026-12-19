@@ -1,8 +1,8 @@
 {
- "built": "2026-12-18 08:17 EST",
- "sweep": "2026-12-18 08:17 EST (48 sources, 5 changed, 5 errors; MTG pull 707 editions + 134 journal entries, 1 new — SMC 2027 — and 1 changed — WAC 2027 submission date 20 Dec 2026 → 10 Jan 2027; no gaps). WAC 2027 deadline extended 20 Dec 2026 → 10 Jan 2027; notification 8 Feb 2027; early bird 1 Mar → 19 Mar 2027; camera-ready 30 Mar → 10 Apr 2027; registrations now open Feb 2027 (was Jan 2027). NEW: SMC 2027 (27–29 Sept 2027, Torino; paper deadline 26 Mar 2027, music call still \"announced very soon\"); verified on smc27.polito.it, whose pages misprint the year (\"March 26th, 2026\", \"SMC 2026 applies\", winter school \"30-02 October 2026\") against a 2027 conference — dates recorded as 2027 per MTG; SMC 2027 pages added to sources.txt. Other changes non-submission: AIMC page re-posted the open call (abstracts 21 Feb 2027 unchanged) and adds bids to host AIMC 2028 (1 Feb 2027 — not a submission call); DIS 2027 Interactivity & Arts added an accessibility paragraph (19 Feb 2027 deadline unchanged); Transmediale dropped its volunteer/accreditation call text now that the 15 Dec deadline passed; MTG aggregator page reflects SMC/WAC. Fetch failures rose from 4 to 5: ACM C&C newly returns a page with no submission-related text; ICMC 2026, SMC society page (now commented out of sources), MUTEK and DAFx unchanged. Nearest closings: MEC 2027 18 Dec (0d), WAC 2027 10 Jan 2027 (23d).",
- "sweep_stats": "48 sources, 5 changed, 5 errors",
- "sweep_latest": "WAC 2027 deadline extended 20 Dec 2026 → 10 Jan 2027; notification 8 Feb 2027; early bird 1 Mar → 19 Mar 2027; camera-ready 30 Mar → 10 Apr 2027; registrations now open Feb 2027 (was Jan 2027). NEW: SMC 2027…",
+ "built": "2026-12-19 08:18 EST",
+ "sweep": "2026-12-19 08:18 EST (50 sources, 2 changed, 4 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). NEW: Audio Mostly 2027 — 13–15 July 2027, UWE Bristol (Bristol, UK), theme “Spiral Imaginings: Sound, Improvisation and Resourcefulness”; calls for papers, music, posters & demos and workshops published (submission portal opening soon); submission deadline 11 Mar 2027 (23:59 AoE); notification 29 Apr 2027; camera-ready and early-bird registration 27 May 2027 — verified on audiomostly.com/2027/info/important-dates; Audio Mostly 2027 dates and call pages added to sources.txt. NIME 2027 page wording tweak only (“calls for Papers, Music & Performance and Art & Installations” — drops “& Research”); deadlines unchanged. MEC 2027 deadline 18 Dec 2026 (AoE) passed → closed. Fetch failures fell from 5 to 4: ACM C&C, ICMC 2026, MUTEK and DAFx unchanged (stale SMC society page commented out of sources). Nearest closings: WAC 2027 10 Jan 2027 (22d), MMSys 2027 11 Jan 2027 (23d). Prior: 2026-12-18 08:17 EST (48 sources, 5 changed, 5 errors; MTG pull 707 editions + 134 journal entries, 1 new — SMC 2027 — and 1 changed — WAC 2027 submission date 20 Dec 2026 → 10 Jan 2027; no gaps). WAC 2027 deadline extended 20 Dec 2026 → 10 Jan 2027; notification 8 Feb 2027; early bird 1 Mar → 19 Mar 2027; camera-ready 30 Mar → 10 Apr 2027; registrations now open Feb 2027 (was Jan 2027). NEW: SMC 2027 (27–29 Sept 2027, Torino; paper deadline 26 Mar 2027, music call still \"announced very soon\"); verified on smc27.polito.it, whose pages misprint the year (\"March 26th, 2026\", \"SMC 2026 applies\", winter school \"30-02 October 2026\") against a 2027 conference — dates recorded as 2027 per MTG; SMC 2027 pages added to sources.txt. Other changes non-submission: AIMC page re-posted the open call (abstracts 21 Feb 2027 unchanged) and adds bids to host AIMC 2028 (1 Feb 2027 — not a submission call); DIS 2027 Interactivity & Arts added an accessibility paragraph (19 Feb 2027 deadline unchanged); Transmediale dropped its volunteer/accreditation call text now that the 15 Dec deadline passed; MTG aggregator page reflects SMC/WAC. Fetch failures rose from 4 to 5: ACM C&C newly returns a page with no submission-related text; ICMC 2026, SMC society page (now commented out of sources), MUTEK and DAFx unchanged. Nearest closings: MEC 2027 18 Dec (0d), WAC 2027 10 Jan 2027 (23d).",
+ "sweep_stats": "50 sources, 2 changed, 4 errors",
+ "sweep_latest": "NEW: Audio Mostly 2027 — 13–15 July 2027, UWE Bristol (Bristol, UK), theme “Spiral Imaginings: Sound, Improvisation and Resourcefulness”; calls for papers, music, posters & demos and workshops published…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -129,23 +129,35 @@
    ]
   },
   {
-   "venue": "Audio Mostly",
-   "event_dates": "30 June–4 July 2025, Coimbra",
-   "what": "papers, music, workshops",
-   "status": "unknown",
-   "status_note": "unknown",
-   "url": "https://audiomostly.com/",
+   "venue": "Audio Mostly 2027",
+   "event_dates": "13–15 July 2027, Bristol, UK (UWE Bristol)",
+   "what": "papers, music compositions, posters & demos, workshops; theme “Spiral Imaginings: Sound, Improvisation and Resourcefulness”",
+   "status": "open",
+   "status_note": "open",
+   "url": "https://audiomostly.com/2027/info/important-dates/",
    "deadlines": [
     {
-     "label": "page still shows 2025 edition",
-     "date": null,
-     "precision": "none",
+     "label": "deadline",
+     "date": "2027-03-11",
+     "precision": "day",
      "note": ""
     },
     {
-     "label": "no 2026/27 dates",
-     "date": null,
-     "precision": "none",
+     "label": "notification",
+     "date": "2027-04-29",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "camera-ready",
+     "date": "2027-05-27",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "early-bird registration",
+     "date": "2027-05-27",
+     "precision": "day",
      "note": ""
     }
    ]
@@ -588,8 +600,8 @@
    "venue": "MEC (Music Encoding) 2027",
    "event_dates": "7–10 June 2027, Rome (German Historical Institute + Pontifical Institute of Sacred Music)",
    "what": "papers, posters, panels",
-   "status": "open",
-   "status_note": "open",
+   "status": "closed",
+   "status_note": "closed",
    "url": "https://music-encoding.org/conference/2027/call/",
    "deadlines": [
     {
