@@ -1,8 +1,8 @@
 {
- "built": "2026-12-21 08:18 EST",
- "sweep": "2026-12-21 08:18 EST (55 sources, 2 changed, 3 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). NEW: Prix Ars Electronica 2027 — open call starts 7 Jan 2027, submission deadline 3 Mar 2027 (5 PM CET), categories reorganised along Art / Technology / Society (2027: Music, Sound & Performance; Life Sciences in Art; Digital Humanity; u19 – create your world; Golden Nica + €10,000 each), preselection Mar–Apr 2027, jury weekend in Linz 8–11 Apr 2027, press conference June 2027, festival 8–12 Sept 2027; \"one submission, two competitions\" with the CARE Austria AI for Social Impact Initiative (S+T+ARTS Prize no longer listed); verified on ars.electronica.art/prix/en. 2026 row replaced in place. ACM C&C: PCS submissions opened 16 Dec 2026 (Society: SIGCHI, Conference: Creativity and Cognition); deadline table unchanged — abstract 19 Jan, full 25 Jan, notification 23 Mar, camera-ready 13 Apr 2027; posters/demos/GSS/UG research 18 Mar; Rendezvous + Creative Computing Contest 23 Apr; \"Virtual\" now worded \"Online\". Fetch failures fell from 4 to 3 (ACM C&C fetched; ICMC 2026, MUTEK, DAFx still return pages with no submission text). Nearest closings: WAC 2027 10 Jan 2027 (20d), MMSys 2027 11 Jan 2027 (21d).",
- "sweep_stats": "55 sources, 2 changed, 3 errors",
- "sweep_latest": "NEW: Prix Ars Electronica 2027 — open call starts 7 Jan 2027, submission deadline 3 Mar 2027 (5 PM CET), categories reorganised along Art / Technology / Society (2027: Music, Sound & Performance; Life Sciences…",
+ "built": "2026-12-22 08:18 EST",
+ "sweep": "2026-12-22 08:18 EST (55 sources, 1 changed, 4 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). SMC 2027 corrected its deadline block from 2026 to 2027: submission deadline (paper & music) 26 Mar 2027, review deadline 23 May 2027, results notification 15 Jun 2027 — the one deadline line now covers both papers and music; submission link still “will be released very soon”. Body text still misprints “SMC 2026 applies” and “SMC 2026 Conference Proceedings” (verified live 22 Dec on smc27.polito.it/call-for-papers). Fetch failures rose from 3 to 4: ACM C&C (cc.acm.org) is back in the failure list (page fetched, no submission-related text; deadline table unchanged as of the 21 Dec read) alongside ICMC 2026, MUTEK and DAFx. No new calls. Nearest closings: WAC 2027 10 Jan 2027 (19d), MMSys 2027 11 Jan 2027 (20d).",
+ "sweep_stats": "55 sources, 1 changed, 4 errors",
+ "sweep_latest": "SMC 2027 corrected its deadline block from 2026 to 2027: submission deadline (paper & music) 26 Mar 2027, review deadline 23 May 2027, results notification 15 Jun 2027 — the one deadline line now covers both…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -929,7 +929,7 @@
   {
    "venue": "SMC (Sound and Music Computing) 2027",
    "event_dates": "27–29 Sept 2027 (winter school 30 Sept–2 Oct), Torino, Italy (Politecnico di Torino + Conservatorio Giuseppe Verdi; partnered with TO LISTEN TO festival)",
-   "what": "papers (≤8 pp, 6 encouraged; single-blind) + music performances & installations (separate call, \"announced very soon\")",
+   "what": "papers (≤8 pp, 6 encouraged; single-blind) + music performances & installations (deadline block now reads “paper & music”)",
    "status": "open",
    "status_note": "open",
    "url": "https://smc27.polito.it/call-for-papers/",
@@ -947,15 +947,15 @@
      "note": ""
     },
     {
-     "label": "results",
+     "label": "results notification",
      "date": "2027-06-15",
      "precision": "day",
      "note": ""
     },
     {
-     "label": "submission link TBA",
-     "date": null,
-     "precision": "none",
+     "label": "submission link TBA (“will be released very soon”) — deadline years corrected from 2026 to 2027 on",
+     "date": "2026-12-22",
+     "precision": "day",
      "note": ""
     }
    ]
