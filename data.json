@@ -1,8 +1,8 @@
 {
- "built": "2026-12-25 08:19 EST",
- "sweep": "2026-12-25 08:19 EST (57 sources, 0 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). No page changes and no deadline moves; quiet sweep. Fetch failures unchanged at 6 (same venues as 24 Dec: WAC 2027, UBIMUS 2027, ICMC 2026, MUTEK, DAFx, ACM C&C; WAC and UBIMUS on codigo.xyz now return pages but still no submission-related text, so their dates stand from the 22 Dec read). Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (11d), WAC 2027 10 Jan 2027 (16d), MMSys 2027 other-track papers 11 Jan 2027 (17d), CHI 2027 journals 14 Jan 2027 (20d). Prior: 2026-12-24 08:20 EST (57 sources, 3 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). No new calls and no deadline moves. All three changes are non-submission: two first-time baselines for the MMSys 2027 deadlines and artifacts pages added to sources yesterday (dates stand as recorded — research rounds 17 Sept / 19 Nov 2026, notification 22 Dec 2026; other-track papers 11 Jan 2027; artifact badging EOI 5 Jan, artifact 1 Feb, other tracks EOI 8 Feb, artifact 20 Feb 2027; camera-ready 19 Feb 2027), and the Ars Electronica news listing rolling from 26 Aug / 17 Nov to 23 Dec 2026 (a Heidi Grundmann obituary line dropped); Prix 2027 dates unchanged (opens 7 Jan 2027, deadline 3 Mar 2027). Fetch failures unchanged at 6: WAC 2027 and UBIMUS 2027 (codigo.xyz hosts unreachable, curl 000; their dates stand from the 22 Dec read), ICMC 2026, MUTEK, DAFx and ACM C&C. Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (12d), WAC 2027 10 Jan 2027 (17d), MMSys 2027 other-track papers 11 Jan 2027 (18d), CHI 2027 journals 14 Jan 2027 (21d). Prior: 2026-12-23 08:18 EST (55 sources, 1 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). MMSys 2027 published an Artifact Review & Badging call, verified live 23 Dec on 2027.acmmmsys.org/artifacts.html: participation is optional and independent of paper acceptance, in two rounds — Research Track: expression of interest 5 Jan 2027, artifact submission 1 Feb 2027; all other tracks: EOI 8 Feb 2027, artifact submission 20 Feb 2027 (Google Form EOI, then artifact by email to the reproducibility chairs). No other deadline moves. Fetch failures rose from 4 to 6: WAC 2027 and UBIMUS 2027 (both on codigo.xyz) now fail with no response at all (curl returns 000 — host unreachable from this network, not a page-content change); their ledger dates (WAC 10 Jan 2027, UBIMUS 8 Feb 2027) stand from the 22 Dec read. ACM C&C, ICMC 2026, MUTEK and DAFx unchanged. Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (13d), WAC 2027 10 Jan 2027 (18d), MMSys 2027 other-track papers 11 Jan 2027 (19d).",
- "sweep_stats": "57 sources, 0 changed, 6 errors",
- "sweep_latest": "No page changes and no deadline moves; quiet sweep. Fetch failures unchanged at 6 (same venues as 24 Dec: WAC 2027, UBIMUS 2027, ICMC 2026, MUTEK, DAFx, ACM C&C; WAC and UBIMUS on codigo.xyz now return pages…",
+ "built": "2026-12-26 08:18 EST",
+ "sweep": "2026-12-26 08:18 EST (57 sources, 1 changed, 4 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). WAC 2027 rewrote its dates block as “Important dates (Schedule Update)” (verified live on wac2027.codigo.xyz): 10 Jan 2027 now reads “Deadline for extended abstracts” (practitioner talks, performances, demos/artworks), paper submission given as 14 Mar 2027, notification 25 Jan 2027, early bird 30 Mar 2027, camera-ready 3 May 2027. The block is internally inconsistent — a 25 Jan notification cannot precede a 14 Mar paper deadline, and the notification line still carries the stale “submissions until dec 20” fragment — so the paper date is marked unclear-check-page and 10 Jan stays the operative nearest date; nothing else moved. Fetch failures fell from 6 to 4: WAC 2027 and UBIMUS 2027 (codigo.xyz hosts) answer again — the UBIMUS live page confirms 10–11 May 2027, deadline 8 Feb 2027 (WAC's page misprints UBIMUS as 9–10 May); ICMC 2026, MUTEK, DAFx and ACM C&C still return pages with no submission-related text. Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (10d), WAC 2027 extended abstracts 10 Jan 2027 (15d), MMSys 2027 other-track papers 11 Jan 2027 (16d), CHI 2027 journals 14 Jan 2027 (19d). Prior: 2026-12-25 08:19 EST (57 sources, 0 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). No page changes and no deadline moves; quiet sweep. Fetch failures unchanged at 6 (same venues as 24 Dec: WAC 2027, UBIMUS 2027, ICMC 2026, MUTEK, DAFx, ACM C&C; WAC and UBIMUS on codigo.xyz now return pages but still no submission-related text, so their dates stand from the 22 Dec read). Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (11d), WAC 2027 10 Jan 2027 (16d), MMSys 2027 other-track papers 11 Jan 2027 (17d), CHI 2027 journals 14 Jan 2027 (20d). Prior: 2026-12-24 08:20 EST (57 sources, 3 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). No new calls and no deadline moves. All three changes are non-submission: two first-time baselines for the MMSys 2027 deadlines and artifacts pages added to sources yesterday (dates stand as recorded — research rounds 17 Sept / 19 Nov 2026, notification 22 Dec 2026; other-track papers 11 Jan 2027; artifact badging EOI 5 Jan, artifact 1 Feb, other tracks EOI 8 Feb, artifact 20 Feb 2027; camera-ready 19 Feb 2027), and the Ars Electronica news listing rolling from 26 Aug / 17 Nov to 23 Dec 2026 (a Heidi Grundmann obituary line dropped); Prix 2027 dates unchanged (opens 7 Jan 2027, deadline 3 Mar 2027). Fetch failures unchanged at 6: WAC 2027 and UBIMUS 2027 (codigo.xyz hosts unreachable, curl 000; their dates stand from the 22 Dec read), ICMC 2026, MUTEK, DAFx and ACM C&C. Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (12d), WAC 2027 10 Jan 2027 (17d), MMSys 2027 other-track papers 11 Jan 2027 (18d), CHI 2027 journals 14 Jan 2027 (21d). Prior: 2026-12-23 08:18 EST (55 sources, 1 changed, 6 errors; MTG pull 707 editions + 134 journal entries, no changes, no gaps — all 12 future-deadline MTG editions already in the ledger). MMSys 2027 published an Artifact Review & Badging call, verified live 23 Dec on 2027.acmmmsys.org/artifacts.html: participation is optional and independent of paper acceptance, in two rounds — Research Track: expression of interest 5 Jan 2027, artifact submission 1 Feb 2027; all other tracks: EOI 8 Feb 2027, artifact submission 20 Feb 2027 (Google Form EOI, then artifact by email to the reproducibility chairs). No other deadline moves. Fetch failures rose from 4 to 6: WAC 2027 and UBIMUS 2027 (both on codigo.xyz) now fail with no response at all (curl returns 000 — host unreachable from this network, not a page-content change); their ledger dates (WAC 10 Jan 2027, UBIMUS 8 Feb 2027) stand from the 22 Dec read. ACM C&C, ICMC 2026, MUTEK and DAFx unchanged. Nearest closings: MMSys 2027 artifact EOI 5 Jan 2027 (13d), WAC 2027 10 Jan 2027 (18d), MMSys 2027 other-track papers 11 Jan 2027 (19d).",
+ "sweep_stats": "57 sources, 1 changed, 4 errors",
+ "sweep_latest": "WAC 2027 rewrote its dates block as “Important dates (Schedule Update)” (verified live on wac2027.codigo.xyz): 10 Jan 2027 now reads “Deadline for extended abstracts” (practitioner talks, performances…",
  "venues": [
   {
    "venue": "ACM C&C (Creativity & Cognition) 2027",
@@ -1214,8 +1214,8 @@
   },
   {
    "venue": "WAC 2027 (Web Audio Conference)",
-   "event_dates": "5–7 May 2027, Porto Seguro, Brazil (UFSB)",
-   "what": "papers (long/short), practitioner talks, performances, artworks/demos, workshops",
+   "event_dates": "5–7 May 2027, Porto Seguro, Brazil (UFSB), hybrid",
+   "what": "papers (long 6–10 pp / short 2–4 pp), practitioner talks, performances, artworks & demos, workshops",
    "status": "open",
    "status_note": "open",
    "url": "https://wac2027.codigo.xyz/",
@@ -1227,33 +1227,39 @@
      "note": ""
     },
     {
-     "label": "deadline",
-     "date": "2026-12-20",
-     "precision": "day",
-     "note": ""
-    },
-    {
      "label": "notification",
-     "date": "2027-02-08",
+     "date": "2027-01-25",
      "precision": "day",
      "note": ""
     },
     {
-     "label": "registrations open",
-     "date": "2027-02",
-     "precision": "month",
+     "label": "paper",
+     "date": "2027-03-14",
+     "precision": "day",
      "note": ""
     },
     {
      "label": "early bird",
-     "date": "2027-03-19",
+     "date": "2027-03-30",
      "precision": "day",
      "note": ""
     },
     {
      "label": "camera-ready",
-     "date": "2027-04-10",
+     "date": "2027-05-03",
      "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "— page's “Important dates (Schedule Update)” read live",
+     "date": "2026-12-26",
+     "precision": "day",
+     "note": ""
+    },
+    {
+     "label": "unclear — check page: the block is internally inconsistent (a 25 Jan notification cannot precede a 14 Mar paper deadline, and the notification line still carries a stale “submissions until dec 20” fragment), so it is not settled whether long/short papers also close 10 Jan",
+     "date": null,
+     "precision": "none",
      "note": ""
     }
    ]
